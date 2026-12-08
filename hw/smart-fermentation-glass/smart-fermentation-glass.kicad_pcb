@@ -8709,6 +8709,7 @@
 		(property "Reference" "C21"
 			(at 0 -1.68 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "6d98ce66-50fd-463d-a8d0-2fbd7d7c1f3b")
 			(effects
 				(font
@@ -13168,6 +13169,7 @@
 		(property "Reference" "R210"
 			(at 0 -1.43 0)
 			(layer "F.SilkS")
+			(hide yes)
 			(uuid "a68f7393-2ce8-4f6d-80ec-deb07b9c22a8")
 			(effects
 				(font
