@@ -10,10 +10,11 @@
 - [ ] U2 (BQ24074 QFN): thermal relief / less copper so it can be reworked without 420°C for 60s (first U2 was lost/damaged in rework)
 - [ ] R5/R6 placement: more clearance — they bridged on rev 1 and killed the EPD booster (GDR pulled to ~80mV)
 
-## Enclosure (lid in `hw/enclosure/`, found while fitting the board, 2026-12-08)
+## Enclosure (in `hw/enclosure/`; puck on a Weck RR100 plastic lid since 2026-12-11)
 - [ ] D5 (WS2812) sits under the e-paper panel and lights up through it, so the lid has no LED window. Move it outside the panel footprint (panel spans board-centre x -25.0..+34.1, y ±14.6, 8 mm above the board) or drop it
-- [ ] USB-C goes through a 10 cm panel-mount extension (90° plug into J603, M2 plate on the lid wall at 16 mm below the board). The wall cutout `usbW` x `usbH` = 12.8 x 5.6 mm is a guess: measure the receptacle bezel and adjust before printing the main body
-- [ ] Battery (Akyga LP103040) ships with JST SYP 2.54 mm; J2 is JST PH 2.0 mm. Re-crimp or change J2. Leads need ~60 mm: from the cell end up past the platform edge to J2 (side entry, plug comes in from the board edge at y -23)
+- [ ] USB-C goes through a 10 cm panel-mount extension (90° plug into J603, M2 plate on the enclosure wall 13 mm below the board). The wall cutout `usbW` x `usbH` = 12.8 x 5.6 mm is a guess: measure the receptacle bezel and adjust before printing the main body
+- [ ] Battery (Akyga LP103040) ships with JST SYP 2.54 mm; J2 is JST PH 2.0 mm. Re-crimp or change J2. The cell lies flat under the board, leads at the -x end. The MFS101D switch sits in the back-left wall, so run the battery + lead through it: about 50 mm cell to switch, then about 35 mm switch to J2
+- [ ] Weck plastic lid dimensions in the model are estimates (`lidR` 56, `lidH` 11, `lidT` 1.5 mm): measure the real lid. Drill it using the enclosure as a template: 5 x 3.4 mm screw holes and one 16 mm sensor hole
 
 ## Open
 - [ ] IC2 (VL53L4CD): ID/boot OK but first range returns raw status 1 (VCSEL continuity) and ranging stalls. Schematic and footprint checked OK — suspect pad 1/2/13 solder joint; reflow and retest before changing anything
