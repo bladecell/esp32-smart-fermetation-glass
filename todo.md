@@ -11,7 +11,7 @@
 - [ ] R5/R6 placement: more clearance — they bridged on rev 1 and killed the EPD booster (GDR pulled to ~80mV)
 
 ## Enclosure (in `hw/enclosure/`; puck on a Weck RR100 plastic lid since 2026-12-11)
-- [ ] D5 (WS2812) sits under the e-paper panel and lights up through it, so the lid has no LED window. Move it outside the panel footprint (panel spans board-centre x -25.0..+34.1, y ±14.6, 8 mm above the board) or drop it
+- [ ] D5 (WS2812) sits under the e-paper panel's edge. The bracket has a notch over it (`ledX`, `ledY`) and the cover has no window, so it only glows through the translucent cover. Moving D5 outside the panel footprint (panel spans board-centre x -25.0..+34.1, y ±14.6) would make it much brighter
 - [ ] USB-C goes through a 10 cm panel-mount extension (90° plug into J603, M2 plate on the enclosure wall 13 mm below the board). The wall cutout `usbW` x `usbH` = 12.8 x 5.6 mm is a guess: measure the receptacle bezel and adjust before printing the main body
 - [ ] Battery (Akyga LP103040) ships with JST SYP 2.54 mm; J2 is JST PH 2.0 mm. Re-crimp or change J2. The cell lies flat under the board, leads at the -x end. The MFS101D switch sits in the back-left wall, so run the battery + lead through it: about 50 mm cell to switch, then about 35 mm switch to J2
 - [ ] Weck plastic lid dimensions in the model are estimates (`lidR` 56, `lidH` 11, `lidT` 1.5 mm): measure the real lid. Drill it using the enclosure as a template: 5 x 3.4 mm screw holes and one 16 mm sensor hole
